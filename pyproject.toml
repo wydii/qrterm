@@ -1,0 +1,22 @@
+[project]
+name = "qrterm"
+version = "0.1.0"
+description = "Command-line QR scanner that streams a webcam and prints decoded contents as soon as they are seen."
+readme = "README.md"
+authors = [
+  { name = "qrterm contributors" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "opencv-python>=4.8"
+]
+
+[project.optional-dependencies]
+dev = ["black", "ruff"]
+
+[project.scripts]
+qrterm = "qrterm.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
